@@ -1,0 +1,120 @@
+.winter-container { 
+  position: fixed; 
+  inset: 0; 
+  overflow: hidden; 
+  /* Syvä yötaivaan gradientti */
+  background: linear-gradient(#0a0f2c, #0d1b3a 40%, #1a2a4f 80%); 
+}
+
+/* REVONTULET */
+.aurora-canvas {
+  position: absolute;
+  top: 70;
+  left: 0;
+  width: 100vw;
+  height: 400vh;
+  z-index: 10; /* Alimpana taustalla */
+  pointer-events: none;
+  mix-blend-mode: screen; /* Tämä on TÄRKEÄ, jotta revontulet ovat läpinäkyviä */
+}
+
+/* TÄHDET & KUU */
+/* Varmista, että Stars-komponentilla on z-index: 1 CSS:ssä tai komponentissa */
+
+.moon-container {
+  position: absolute;
+  top: 10%;
+  right: 15%;
+  z-index: 2; /* Kuu on revontulien päällä */
+  opacity: 0.9;
+}
+
+.moon-container svg {
+  filter: drop-shadow(0 0 15px rgba(255, 252, 224, 0.5));
+}
+
+/* JÄRVI JA METSÄ */
+.frozen-lake {
+  position: absolute;
+  bottom: 20vh;
+  left: 0;
+  width: 100%;
+  height: 22vh;
+  z-index: 5;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(5, 123, 165, 0.55),
+    rgba(150, 200, 230, 0.45),
+    rgba(100, 150, 190, 0.35),
+    rgba(3, 57, 110, 0.25),
+    transparent
+  );
+  backdrop-filter: blur(2px);
+  box-shadow: 0 -20px 25px rgba(180, 220, 255, 0.4) inset,
+              0 5px 15px rgba(255, 255, 255, 0.25) inset;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 45%, transparent 100%);
+}
+
+.tykkylumi-forest {
+  position: absolute;
+  bottom: 18vh;
+  left: 0;
+  width: 100%;
+  height: 26vh;
+  z-index: 6;
+  pointer-events: none;
+  background: linear-gradient(to top, #dfefff 0%, #e8f5ff 40%, #f6fbff 70%, transparent 100%);
+  mask-image: radial-gradient(circle at 10% 90%, black 0%, transparent 70%),
+              radial-gradient(circle at 25% 85%, black 0%, transparent 70%),
+              radial-gradient(circle at 40% 92%, black 0%, transparent 70%),
+              radial-gradient(circle at 60% 88%, black 0%, transparent 70%),
+              radial-gradient(circle at 75% 93%, black 0%, transparent 70%),
+              radial-gradient(circle at 90% 87%, black 0%, transparent 70%);
+  mask-size: 10% 20%;
+  mask-repeat: repeat-x;
+  filter: blur(3px) brightness(1.15);
+}
+
+/* LUMIPENKAT */
+.snow-ground { 
+  position: absolute; 
+  bottom: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 40vh; 
+  z-index: 8; 
+}
+
+.snow-side-left { 
+  position: absolute; 
+  bottom: 0; 
+  left: 0; /* Korjattu tästä yksikkö */
+  width: 60vw; 
+  height: 90vh; 
+  z-index: 10; 
+}
+
+.snow-side-right { 
+  position: absolute; 
+  bottom: 0; 
+  right: 0; 
+  width: 40vw; 
+  height: 45vh; 
+  z-index: 7; 
+}
+
+/* LUMISADE PÄÄLLIMMÄISENÄ */
+.snowfall-layer { 
+  position: absolute; 
+  inset: 0; 
+  z-index: 20; 
+}
+
+
+
+
+
+
+
+
